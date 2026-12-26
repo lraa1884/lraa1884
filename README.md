@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Leen Alakeel
 
-<!--
-**lraa1884/lraa1884** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science graduate building backend, full-stack and machine learning projects.
+Former Head of AI at Google Developer Groups (GDG) on Campus Qassim.
 
-Here are some ideas to get you started:
+**Portfolio:** https://lraa1884.github.io
+**LinkedIn:** https://linkedin.com/in/leen-alakeel-a301bb207
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools
+Python · FastAPI · Django · PostgreSQL · Flutter · Next.js · Scikit-learn · Docker
+
+## Projects
+- **WaslTech:** digital invoice and POS platform (team graduation project)
+- **Smart Waste Dashboard:** waste forecasting across Saudi cities
+- **PharmaSales:** multilingual pharmacy e-commerce
+- **AI Salary Prediction:** comparing three ML models
